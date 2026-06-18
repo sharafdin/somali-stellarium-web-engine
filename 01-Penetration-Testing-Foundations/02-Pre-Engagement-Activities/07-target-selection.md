@@ -12,6 +12,8 @@ CIDR notation is used to describe groups of IP addresses. For example, `192.168.
 
 When a scope includes a range such as `203.0.113.0/28`, every address inside that range becomes part of the target list. Before scanning, the tester should verify that the range still belongs to the client and that the information is current. Using an outdated range can result in testing systems that are no longer owned by the organization.
 
+> **Reference:** See the [IPv4 CIDR Chart](../../resources/IPv4_CIDR_Chart.md) for a quick lookup of how each prefix maps to a host count and subnet mask.
+
 ---
 
 ## Domains and Subdomains
