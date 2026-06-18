@@ -37,6 +37,10 @@ The complete CompTIA PenTest+ PT0-003 exam blueprint is available here:
 
 - [CompTIA PenTest+ PT0-003 Exam Objectives](./resources/comptia-pentest-plus-pt0-003-exam-objectives.pdf)
 
+## Resources
+
+- [Real World Applied — Pre-Engagement Activities](./resources/pre-engagement-real-world-applied/) — A practical companion to the [Pre-Engagement Activities](./01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/) chapter that ties all eight lessons together through one fictional engagement, from first call to kickoff: scenario walkthrough, sample agreements, a filled-in ROE, scope and target list, and pre-engagement checklists.
+
 ## Ethical Use
 
 All penetration-testing techniques must be used only on systems you own or have explicit written authorization to test. Scope, rules of engagement, and legal requirements must be established before any testing begins.
