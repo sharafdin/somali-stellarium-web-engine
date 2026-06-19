@@ -58,3 +58,7 @@ The complete CompTIA PenTest+ PT0-003 exam blueprint is available here:
 ## Ethical Use
 
 All penetration-testing techniques must be used only on systems you own or have explicit written authorization to test. Scope, rules of engagement, and legal requirements must be established before any testing begins.
+
+## License
+
+This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
