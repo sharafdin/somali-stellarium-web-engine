@@ -13,6 +13,20 @@ Current coverage focuses on Engagement Management objectives 1.1 through 1.3.
 | [Introduction](./01-Penetration-Testing-Foundations/01-Introduction/) | 3 | Exam overview and study preparation |
 | [Pre-Engagement Activities](./01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/) | 8 | 1.1, 1.2 |
 
+## Requirements
+
+CompTIA PenTest+ PT0-003 has **no mandatory prerequisites**, so anyone may take the exam. To get the most out of this study guide, however, the following background knowledge is recommended:
+
+- **Networking fundamentals** — TCP/IP, common ports and protocols, subnetting and CIDR, routing, and the OSI model.
+- **Basic cybersecurity concepts** — the CIA triad, common threats and vulnerabilities, authentication, and access control.
+- **Familiarity with Linux and Windows** — navigating both operating systems, file systems, users and permissions, and core services.
+- **Command-line usage** — comfort working in a terminal/shell on both Linux (Bash) and Windows (PowerShell/cmd).
+- **Introductory scripting** — reading and writing simple scripts in languages such as Bash, Python, or PowerShell to automate tasks.
+- **Web technologies** — how HTTP/HTTPS, web servers, and web applications work, including basic familiarity with HTML and request/response flows.
+- **Virtualization** — setting up and running virtual machines (e.g., VirtualBox or VMware) to build a safe, isolated lab environment for hands-on practice.
+
+Knowledge equivalent to **CompTIA Network+** and **CompTIA Security+** is recommended but **not required**. These certifications cover much of the networking and security foundation above and provide a strong starting point before tackling PenTest+.
+
 ## Exam Domains
 
 | Domain | Percentage of Examination |
