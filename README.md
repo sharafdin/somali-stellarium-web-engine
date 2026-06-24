@@ -12,6 +12,7 @@ Current coverage focuses on Engagement Management objectives 1.1 through 1.3.
 |---------|---------|-----------------|
 | [Introduction](./01-Penetration-Testing-Foundations/01-Introduction/) | 3 | Exam overview and study preparation |
 | [Pre-Engagement Activities](./01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/) | 8 | 1.1, 1.2 |
+| [Frameworks](./01-Penetration-Testing-Foundations/03-Frameworks/) | 11 | 1.3 |
 
 ## Requirements
 
