@@ -12,7 +12,7 @@ MASVS is the Mobile Application Security Verification Standard published by OWAS
 
 Mobile security is different from web security because mobile devices introduce additional attack surfaces such as local storage, device keystores, deep links, push notifications, backups, and client-side binaries that can be reverse engineered. MASVS helps evaluate these areas that are not covered by traditional web checklists. When a scenario focuses on Android or iOS controls, secure storage, certificate pinning, or mobile-specific protections, MASVS is usually the correct framework.
 
-## Topic 2: Major MASVS Domains
+## Major MASVS Domains
 
 MASVS organizes mobile security requirements into eight domains: STORAGE, CRYPTO, AUTH, NETWORK, PLATFORM, CODE, RESILIENCE, and PRIVACY. These domains cover the major security areas that should be reviewed in Android and iOS applications.
 
