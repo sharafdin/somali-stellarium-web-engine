@@ -1,0 +1,15 @@
+{
+  "title": "3. Frameworks",
+  "pages": [
+    "index",
+    "01-frameworks-overview",
+    "02-mitre-attack",
+    "03-owasp",
+    "04-masvs",
+    "05-ptes",
+    "06-osstmm",
+    "07-crest",
+    "08-stride",
+    "09-dread"
+  ]
+}
