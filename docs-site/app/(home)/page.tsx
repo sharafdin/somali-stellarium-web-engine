@@ -1,8 +1,8 @@
 import Link from 'next/link';
-import { buttonVariants } from 'fumadocs-ui/components/ui/button';
-import { cn } from '@/lib/cn';
+import { flattenTree } from 'fumadocs-core/page-tree';
 import { source } from '@/lib/source';
 import { CourseProgress } from '@/components/course-progress';
+import { StartCourseButton } from '@/components/start-course-button';
 
 const FOUNDATIONS_FOLDER = '01-penetration-testing-foundations';
 
@@ -30,22 +30,29 @@ function getChapters() {
     });
 }
 
-function getStartHref(chapters: ReturnType<typeof getChapters>) {
-  const first = chapters[0];
-  if (!first) return '/docs';
+/**
+ * Real lesson pages only, in true reading order (respects meta.json, same
+ * order Fumadocs uses for its own previous/next navigation) -- overview/index
+ * pages (chapter landing pages, the site root, resources index) are excluded
+ * since they're navigation, not something a student "continues" into.
+ */
+function getLessonHrefs() {
+  const indexUrls = new Set(
+    source
+      .getPages()
+      .filter((page) => page.path === 'index.mdx' || page.path.endsWith('/index.mdx'))
+      .map((page) => page.url),
+  );
 
-  const firstLesson = source
-    .getPages()
-    .filter((page) => page.url.startsWith(`${first.href}/`))
-    .sort((a, b) => a.url.localeCompare(b.url))[0];
-
-  return firstLesson?.url ?? first.href;
+  return flattenTree(source.pageTree.children)
+    .map((item) => item.url)
+    .filter((url) => !indexUrls.has(url));
 }
 
 export default function HomePage() {
   const chapters = getChapters();
   const totalPages = source.getPages().length;
-  const startHref = getStartHref(chapters);
+  const hrefs = getLessonHrefs();
 
   return (
     <main className="flex flex-1 flex-col">
@@ -61,12 +68,7 @@ export default function HomePage() {
           key points for review — covering engagement management, reconnaissance, vulnerability
           discovery, exploitation, and post-exploitation.
         </p>
-        <Link
-          href={startHref}
-          className={cn(buttonVariants({ color: 'primary' }), 'px-6 py-3 text-base font-semibold')}
-        >
-          Start the Course
-        </Link>
+        <StartCourseButton hrefs={hrefs} />
         <CourseProgress total={totalPages} />
       </section>
 
