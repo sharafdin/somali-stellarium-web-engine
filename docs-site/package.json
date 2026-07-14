@@ -11,6 +11,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@base-ui/react": "^1.6.0",
     "cnfast": "^0.0.8",
     "fumadocs-core": "16.11.4",
     "fumadocs-mdx": "15.1.1",
@@ -19,7 +20,8 @@
     "next": "16.2.10",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "zod": "^4.4.3"
+    "zod": "^4.4.3",
+    "zustand": "^5.0.14"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.2",

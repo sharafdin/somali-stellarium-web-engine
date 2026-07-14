@@ -1,21 +1,21 @@
 'use client';
 
-import { useSyncExternalStore } from 'react';
-import { completedCount, subscribeToProgress } from '@/lib/progress';
+import { useProgressStore, getCourseStats } from '@/lib/progress-store';
 
-export function CourseProgress({ total }: { total: number }) {
-  const done = useSyncExternalStore(subscribeToProgress, completedCount, () => 0);
+export function CourseProgress({ hrefs }: { hrefs: string[] }) {
+  const lessons = useProgressStore((state) => state.lessons);
+  const { completedCount, totalCount } = getCourseStats(lessons, hrefs);
 
-  if (done === 0) return null;
+  if (completedCount === 0) return null;
 
-  const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+  const pct = totalCount > 0 ? Math.round((completedCount / totalCount) * 100) : 0;
 
   return (
     <div className="flex w-full max-w-xs flex-col gap-1.5">
       <div className="flex justify-between text-xs text-fd-muted-foreground">
         <span>Your progress</span>
         <span>
-          {done} / {total} pages
+          {completedCount} / {totalCount} lessons
         </span>
       </div>
       <div className="h-1.5 w-full overflow-hidden rounded-full bg-fd-secondary">
