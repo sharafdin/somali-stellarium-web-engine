@@ -3,6 +3,7 @@ import { Tab, Tabs } from 'fumadocs-ui/components/tabs';
 import { Step, Steps } from 'fumadocs-ui/components/steps';
 import { buttonVariants } from 'fumadocs-ui/components/ui/button';
 import { cn } from '@/lib/cn';
+import { VideoLink } from './video-link';
 import type { MDXComponents } from 'mdx/types';
 import type { ComponentProps } from 'react';
 
@@ -18,6 +19,7 @@ export function getMDXComponents(components?: MDXComponents) {
     Step,
     Steps,
     Button,
+    VideoLink,
     ...components,
   } satisfies MDXComponents;
 }
