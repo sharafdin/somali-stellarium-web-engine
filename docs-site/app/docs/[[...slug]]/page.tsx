@@ -1,4 +1,10 @@
-import { getPageImage, getPageMarkdownUrl, source } from '@/lib/source';
+import {
+  getChapterLessonGroups,
+  getOrderedLessonHrefs,
+  getPageImage,
+  getPageMarkdownUrl,
+  source,
+} from '@/lib/source';
 import {
   DocsBody,
   DocsDescription,
@@ -44,7 +50,12 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
             a: createRelativeLink(source, page),
           })}
         />
-        <LessonProgress slug={page.url} nextHref={next?.url} />
+        <LessonProgress
+          slug={page.url}
+          nextHref={next?.url}
+          lessonHrefs={getOrderedLessonHrefs()}
+          chapterGroups={getChapterLessonGroups()}
+        />
       </DocsBody>
     </DocsPage>
   );

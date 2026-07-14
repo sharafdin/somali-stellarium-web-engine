@@ -1,15 +1,10 @@
 'use client';
 
-import { useSyncExternalStore } from 'react';
 import { Check } from 'lucide-react';
-import { isPageComplete, subscribeToProgress } from '@/lib/progress';
+import { useProgressStore } from '@/lib/progress-store';
 
 export function CompletedBadge({ slug }: { slug: string }) {
-  const done = useSyncExternalStore(
-    subscribeToProgress,
-    () => isPageComplete(slug),
-    () => false,
-  );
+  const done = useProgressStore((state) => Boolean(state.lessons[slug]?.completedAt));
 
   if (!done) return null;
 

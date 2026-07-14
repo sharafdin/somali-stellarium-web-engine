@@ -2,6 +2,8 @@
 
 A structured study guide for the CompTIA PenTest+ PT0-003 certification. The material combines exam-focused explanations, practical examples, and key points for review.
 
+**[Read the course online](https://comptia-pentest-plus-pt0-003.vercel.app)** — the same content as a browsable docs site with search, dark mode, and progress tracking.
+
 ## Course Content
 
 ### [1. Penetration Testing Foundations](./01-Penetration-Testing-Foundations/)

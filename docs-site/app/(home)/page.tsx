@@ -1,8 +1,8 @@
 import Link from 'next/link';
-import { flattenTree } from 'fumadocs-core/page-tree';
-import { source } from '@/lib/source';
+import { getChapterLessonGroups, getOrderedLessonHrefs, source } from '@/lib/source';
 import { CourseProgress } from '@/components/course-progress';
 import { StartCourseButton } from '@/components/start-course-button';
+import { CourseCompleteCard } from '@/components/course-complete-card';
 
 const FOUNDATIONS_FOLDER = '01-penetration-testing-foundations';
 
@@ -30,29 +30,10 @@ function getChapters() {
     });
 }
 
-/**
- * Real lesson pages only, in true reading order (respects meta.json, same
- * order Fumadocs uses for its own previous/next navigation) -- overview/index
- * pages (chapter landing pages, the site root, resources index) are excluded
- * since they're navigation, not something a student "continues" into.
- */
-function getLessonHrefs() {
-  const indexUrls = new Set(
-    source
-      .getPages()
-      .filter((page) => page.path === 'index.mdx' || page.path.endsWith('/index.mdx'))
-      .map((page) => page.url),
-  );
-
-  return flattenTree(source.pageTree.children)
-    .map((item) => item.url)
-    .filter((url) => !indexUrls.has(url));
-}
-
 export default function HomePage() {
   const chapters = getChapters();
-  const totalPages = source.getPages().length;
-  const hrefs = getLessonHrefs();
+  const hrefs = getOrderedLessonHrefs();
+  const chapterGroups = getChapterLessonGroups();
 
   return (
     <main className="flex flex-1 flex-col">
@@ -69,7 +50,8 @@ export default function HomePage() {
           discovery, exploitation, and post-exploitation.
         </p>
         <StartCourseButton hrefs={hrefs} />
-        <CourseProgress total={totalPages} />
+        <CourseProgress hrefs={hrefs} />
+        <CourseCompleteCard hrefs={hrefs} chapterGroups={chapterGroups} />
       </section>
 
       <section className="mx-auto w-full max-w-5xl px-4 pb-20">
