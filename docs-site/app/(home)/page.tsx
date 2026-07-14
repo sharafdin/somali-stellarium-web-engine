@@ -1,32 +1,52 @@
 import Link from 'next/link';
 import { buttonVariants } from 'fumadocs-ui/components/ui/button';
 import { cn } from '@/lib/cn';
+import { source } from '@/lib/source';
+import { CourseProgress } from '@/components/course-progress';
 
-const chapters = [
-  {
-    number: '01',
-    title: 'Introduction',
-    description: 'Certification overview, how to build a study plan, and the penetration testing lifecycle.',
-    tag: 'Exam overview',
-    href: '/docs/01-penetration-testing-foundations/01-introduction',
-  },
-  {
-    number: '02',
-    title: 'Pre-Engagement Activities',
-    description: 'Scope, compliance, agreements, legal and ethical considerations, and rules of engagement.',
-    tag: 'Objectives 1.1, 1.2',
-    href: '/docs/01-penetration-testing-foundations/02-pre-engagement-activities',
-  },
-  {
-    number: '03',
-    title: 'Frameworks',
-    description: 'Industry frameworks for methodology, threat modeling, and risk scoring.',
-    tag: 'Objective 1.3',
-    href: '/docs/01-penetration-testing-foundations/03-frameworks',
-  },
-];
+const FOUNDATIONS_FOLDER = '01-penetration-testing-foundations';
+
+function getChapters() {
+  return source
+    .getPages()
+    .filter((page) => {
+      const parts = page.path.split('/');
+      return parts.length === 3 && parts[0] === FOUNDATIONS_FOLDER && parts[2] === 'index.mdx';
+    })
+    .sort((a, b) => a.path.localeCompare(b.path))
+    .map((page) => {
+      const folderName = page.path.split('/')[1];
+      const objectives = page.data.objectives;
+
+      return {
+        number: folderName.slice(0, 2),
+        title: page.data.title.split(' — ').pop() ?? page.data.title,
+        description: page.data.description ?? '',
+        tag: objectives?.length
+          ? `Objective${objectives.length > 1 ? 's' : ''} ${objectives.join(', ')}`
+          : 'Overview',
+        href: page.url,
+      };
+    });
+}
+
+function getStartHref(chapters: ReturnType<typeof getChapters>) {
+  const first = chapters[0];
+  if (!first) return '/docs';
+
+  const firstLesson = source
+    .getPages()
+    .filter((page) => page.url.startsWith(`${first.href}/`))
+    .sort((a, b) => a.url.localeCompare(b.url))[0];
+
+  return firstLesson?.url ?? first.href;
+}
 
 export default function HomePage() {
+  const chapters = getChapters();
+  const totalPages = source.getPages().length;
+  const startHref = getStartHref(chapters);
+
   return (
     <main className="flex flex-1 flex-col">
       <section className="flex flex-col items-center gap-6 px-4 pt-16 pb-12 text-center md:pt-24 md:pb-16">
@@ -42,11 +62,12 @@ export default function HomePage() {
           discovery, exploitation, and post-exploitation.
         </p>
         <Link
-          href="/docs/01-penetration-testing-foundations/01-introduction/01-what-is-pentest-plus"
+          href={startHref}
           className={cn(buttonVariants({ color: 'primary' }), 'px-6 py-3 text-base font-semibold')}
         >
           Start the Course
         </Link>
+        <CourseProgress total={totalPages} />
       </section>
 
       <section className="mx-auto w-full max-w-5xl px-4 pb-20">
