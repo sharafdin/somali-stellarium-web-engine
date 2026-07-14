@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { buttonVariants } from 'fumadocs-ui/components/ui/button';
 import { cn } from '@/lib/cn';
+import { source } from '@/lib/source';
+import { CourseProgress } from '@/components/course-progress';
 
 const chapters = [
   {
@@ -27,6 +29,8 @@ const chapters = [
 ];
 
 export default function HomePage() {
+  const totalPages = source.getPages().length;
+
   return (
     <main className="flex flex-1 flex-col">
       <section className="flex flex-col items-center gap-6 px-4 pt-16 pb-12 text-center md:pt-24 md:pb-16">
@@ -47,6 +51,7 @@ export default function HomePage() {
         >
           Start the Course
         </Link>
+        <CourseProgress total={totalPages} />
       </section>
 
       <section className="mx-auto w-full max-w-5xl px-4 pb-20">
