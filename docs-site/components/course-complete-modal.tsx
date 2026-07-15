@@ -1,11 +1,13 @@
 'use client';
 
+import { useEffect } from 'react';
 import { Dialog } from '@base-ui/react/dialog';
 import Link from 'next/link';
 import { X } from 'lucide-react';
 import { buttonVariants } from 'fumadocs-ui/components/ui/button';
 import { cn } from '@/lib/cn';
 import { formatDate, type CourseStats } from '@/lib/progress-store';
+import { fireCourseConfetti } from '@/lib/confetti';
 
 export function CourseCompleteModal({
   open,
@@ -18,6 +20,10 @@ export function CourseCompleteModal({
   stats: CourseStats;
   chapters: { completed: number; total: number };
 }) {
+  useEffect(() => {
+    if (open) fireCourseConfetti();
+  }, [open]);
+
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
