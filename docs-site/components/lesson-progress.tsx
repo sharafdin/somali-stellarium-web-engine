@@ -6,6 +6,7 @@ import { Check } from 'lucide-react';
 import { buttonVariants } from 'fumadocs-ui/components/ui/button';
 import { cn } from '@/lib/cn';
 import { useProgressStore, getCourseStats, getCompletedChapterCount } from '@/lib/progress-store';
+import { fireLessonConfetti } from '@/lib/confetti';
 import { CourseCompleteModal } from './course-complete-modal';
 
 const REDIRECT_SECONDS = 3;
@@ -60,6 +61,7 @@ export function LessonProgress({
       return;
     }
 
+    fireLessonConfetti();
     if (nextHref) setCountdown(REDIRECT_SECONDS);
   }
 
