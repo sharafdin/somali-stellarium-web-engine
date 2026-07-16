@@ -15,3 +15,4 @@ Industry frameworks for penetration testing methodology, threat modeling, and ri
 9. [DREAD](./09-dread.md) — Risk scoring across five threat categories
 10. [OCTAVE](./10-octave.md) — Organizational risk-based threat and vulnerability evaluation
 11. [The Purdue Model](./11-purdue-model.md) — ICS/OT network segmentation architecture
+12. [Frameworks Recap](./12-frameworks-recap.md) — Summary of all frameworks, how they differ, and how they work together
