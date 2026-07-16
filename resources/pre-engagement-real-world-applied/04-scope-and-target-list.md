@@ -1,9 +1,9 @@
 # Scope and Target List — Hilaac Pay Engagement
 
 This is the applied version of three lessons at once: which **assessment types** were chosen
-([Types of Assessments](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/03-types-of-assessments.md)), the precise **target list**
-([Target Selection](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/07-target-selection.md)), and who owns what in the cloud
-([Shared Responsibility Model](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/08-shared-responsibility-model.md)).
+([Types of Assessments](../../02-Pre-Engagement-Activities/03-types-of-assessments.md)), the precise **target list**
+([Target Selection](../../02-Pre-Engagement-Activities/07-target-selection.md)), and who owns what in the cloud
+([Shared Responsibility Model](../../02-Pre-Engagement-Activities/08-shared-responsibility-model.md)).
 
 > Attached to SOW #SOW-2026-014. (Fictional sample for study — addresses use the reserved
 > documentation ranges from RFC 5737.)
@@ -70,7 +70,7 @@ Removed from the target list even though some sit inside in-scope ranges:
 ## 4. Cloud Shared Responsibility
 
 Because Hilaac Pay runs on AWS, it can only authorize testing of the parts **it** controls. AWS
-owns the rest. (See [Shared Responsibility Model](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/08-shared-responsibility-model.md).)
+owns the rest. (See [Shared Responsibility Model](../../02-Pre-Engagement-Activities/08-shared-responsibility-model.md).)
 
 | Layer | Owner | In this engagement? |
 |-------|-------|---------------------|

@@ -2,7 +2,7 @@
 
 This is a **filled-in ROE** for the Hilaac Pay engagement, written the way a real one would appear
 inside the SOW. It is the document itself, not an explanation. For the meaning of each section, see
-[Rules of Engagement](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/06-rules-of-engagement.md).
+[Rules of Engagement](../../02-Pre-Engagement-Activities/06-rules-of-engagement.md).
 
 > Attached to and incorporated into **SOW #SOW-2026-014**. Client: Hilaac Pay, Inc. Tester:
 > Maryooleey. (Fictional sample for study.)

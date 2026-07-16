@@ -28,11 +28,11 @@ documents, the rules, the scope, and the final pre-flight checklist.
 
 | File | What it shows | Based on lesson(s) |
 |------|---------------|--------------------|
-| [01-scenario-walkthrough.md](./01-scenario-walkthrough.md) | The engagement timeline: first call → kickoff | [1. Pre-Engagement Activities](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/01-pre-engagement-activities.md), [5. Legal and Ethical](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/05-legal-and-ethical.md) |
-| [02-sample-agreements.md](./02-sample-agreements.md) | Sample NDA, MSA, SOW, ToS + authorization letter | [4. Types of Agreements](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/04-types-of-agreements.md) |
-| [03-rules-of-engagement.md](./03-rules-of-engagement.md) | A filled-in ROE for the engagement | [6. Rules of Engagement](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/06-rules-of-engagement.md) |
-| [04-scope-and-target-list.md](./04-scope-and-target-list.md) | Scope worksheet, target list, exclusions, cloud split | [3. Types of Assessments](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/03-types-of-assessments.md), [7. Target Selection](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/07-target-selection.md), [8. Shared Responsibility Model](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/08-shared-responsibility-model.md) |
-| [05-pre-engagement-checklist.md](./05-pre-engagement-checklist.md) | Practical "before we test" checklists | [1. Pre-Engagement Activities](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/01-pre-engagement-activities.md), [2. Regulations and Standards](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/02-regulations-and-standards.md) |
+| [01-scenario-walkthrough.md](./01-scenario-walkthrough.md) | The engagement timeline: first call → kickoff | [1. Pre-Engagement Activities](../../02-Pre-Engagement-Activities/01-pre-engagement-activities.md), [5. Legal and Ethical](../../02-Pre-Engagement-Activities/05-legal-and-ethical.md) |
+| [02-sample-agreements.md](./02-sample-agreements.md) | Sample NDA, MSA, SOW, ToS + authorization letter | [4. Types of Agreements](../../02-Pre-Engagement-Activities/04-types-of-agreements.md) |
+| [03-rules-of-engagement.md](./03-rules-of-engagement.md) | A filled-in ROE for the engagement | [6. Rules of Engagement](../../02-Pre-Engagement-Activities/06-rules-of-engagement.md) |
+| [04-scope-and-target-list.md](./04-scope-and-target-list.md) | Scope worksheet, target list, exclusions, cloud split | [3. Types of Assessments](../../02-Pre-Engagement-Activities/03-types-of-assessments.md), [7. Target Selection](../../02-Pre-Engagement-Activities/07-target-selection.md), [8. Shared Responsibility Model](../../02-Pre-Engagement-Activities/08-shared-responsibility-model.md) |
+| [05-pre-engagement-checklist.md](./05-pre-engagement-checklist.md) | Practical "before we test" checklists | [1. Pre-Engagement Activities](../../02-Pre-Engagement-Activities/01-pre-engagement-activities.md), [2. Regulations and Standards](../../02-Pre-Engagement-Activities/02-regulations-and-standards.md) |
 
 ---
 

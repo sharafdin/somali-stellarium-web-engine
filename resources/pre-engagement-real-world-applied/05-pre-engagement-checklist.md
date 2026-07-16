@@ -2,8 +2,8 @@
 
 The practical "before we test" checklists for the Hilaac Pay engagement. These tie together
 everything from this chapter into things a tester actually ticks off. Nothing on the first scan
-happens until every box is checked. (Concepts: [Pre-Engagement Activities](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/01-pre-engagement-activities.md)
-and [Regulations and Standards](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/02-regulations-and-standards.md).)
+happens until every box is checked. (Concepts: [Pre-Engagement Activities](../../02-Pre-Engagement-Activities/01-pre-engagement-activities.md)
+and [Regulations and Standards](../../02-Pre-Engagement-Activities/02-regulations-and-standards.md).)
 
 > Reusable template — the boxes below are filled for the Hilaac Pay example.
 

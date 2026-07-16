@@ -6,15 +6,15 @@ A structured study guide for the CompTIA PenTest+ PT0-003 certification. The mat
 
 ## Course Content
 
-### [1. Penetration Testing Foundations](./01-Penetration-Testing-Foundations/)
+### 1. Penetration Testing Foundations
 
 Current coverage focuses on Engagement Management objectives 1.1 through 1.3.
 
 | Chapter | Lessons | Exam Objectives |
 |---------|---------|-----------------|
-| [Introduction](./01-Penetration-Testing-Foundations/01-Introduction/) | 3 | Exam overview and study preparation |
-| [Pre-Engagement Activities](./01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/) | 8 | 1.1, 1.2 |
-| [Frameworks](./01-Penetration-Testing-Foundations/03-Frameworks/) | 11 | 1.3 |
+| [Introduction](./01-Introduction/) | 3 | Exam overview and study preparation |
+| [Pre-Engagement Activities](./02-Pre-Engagement-Activities/) | 8 | 1.1, 1.2 |
+| [Frameworks](./03-Frameworks/) | 11 | 1.3 |
 
 ## Requirements
 
@@ -43,7 +43,7 @@ Knowledge equivalent to **CompTIA Network+** and **CompTIA Security+** is recomm
 
 ## How to Use This Guide
 
-1. Begin with the [Introduction](./01-Penetration-Testing-Foundations/01-Introduction/) to understand the exam and build a study plan.
+1. Begin with the [Introduction](./01-Introduction/) to understand the exam and build a study plan.
 2. Work through each chapter and lesson in numerical order.
 3. Review the official objectives to confirm coverage and identify topics requiring more practice.
 4. Reinforce the material with authorized hands-on labs and practice questions.
@@ -56,7 +56,7 @@ The complete CompTIA PenTest+ PT0-003 exam blueprint is available here:
 
 ## Resources
 
-- [Real World Applied — Pre-Engagement Activities](./resources/pre-engagement-real-world-applied/) — A practical companion to the [Pre-Engagement Activities](./01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/) chapter that ties all eight lessons together through one fictional engagement, from first call to kickoff: scenario walkthrough, sample agreements, a filled-in ROE, scope and target list, and pre-engagement checklists.
+- [Real World Applied — Pre-Engagement Activities](./resources/pre-engagement-real-world-applied/) — A practical companion to the [Pre-Engagement Activities](./02-Pre-Engagement-Activities/) chapter that ties all eight lessons together through one fictional engagement, from first call to kickoff: scenario walkthrough, sample agreements, a filled-in ROE, scope and target list, and pre-engagement checklists.
 
 ## Ethical Use
 

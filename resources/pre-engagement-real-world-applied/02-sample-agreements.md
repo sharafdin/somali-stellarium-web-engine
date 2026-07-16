@@ -2,7 +2,7 @@
 
 These are **compact sample excerpts** of the documents signed during the Hilaac Pay engagement, in
 the order they were signed. Each one answers a different question. For the concepts behind each
-document, see [Types of Agreements](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/04-types-of-agreements.md).
+document, see [Types of Agreements](../../02-Pre-Engagement-Activities/04-types-of-agreements.md).
 
 > **Fictional samples for study only — not legal templates.** Real documents are longer and must be
 > reviewed by qualified legal counsel.

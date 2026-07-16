@@ -2,8 +2,8 @@
 
 This is the full pre-engagement timeline for **Hilaac Pay**, step by step. Notice that none of
 this is testing yet — every step is **planning, legal, or scoping work**. The first scan does not
-happen until the very end. (See [Pre-Engagement Activities](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/01-pre-engagement-activities.md) for
-the planning-vs-testing distinction, and [Legal and Ethical](../../01-Penetration-Testing-Foundations/02-Pre-Engagement-Activities/05-legal-and-ethical.md) for why
+happen until the very end. (See [Pre-Engagement Activities](../../02-Pre-Engagement-Activities/01-pre-engagement-activities.md) for
+the planning-vs-testing distinction, and [Legal and Ethical](../../02-Pre-Engagement-Activities/05-legal-and-ethical.md) for why
 authorization comes before anything else.)
 
 The cast:
