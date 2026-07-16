@@ -14,7 +14,7 @@ Current coverage focuses on Engagement Management objectives 1.1 through 1.3.
 |---------|---------|-----------------|
 | [Introduction](./01-Introduction/) | 3 | Exam overview and study preparation |
 | [Pre-Engagement Activities](./02-Pre-Engagement-Activities/) | 8 | 1.1, 1.2 |
-| [Frameworks](./03-Frameworks/) | 11 | 1.3 |
+| [Frameworks](./03-Frameworks/) | 12 | 1.3 |
 
 ## Requirements
 
@@ -57,6 +57,7 @@ The complete CompTIA PenTest+ PT0-003 exam blueprint is available here:
 ## Resources
 
 - [Real World Applied — Pre-Engagement Activities](./resources/pre-engagement-real-world-applied/) — A practical companion to the [Pre-Engagement Activities](./02-Pre-Engagement-Activities/) chapter that ties all eight lessons together through one fictional engagement, from first call to kickoff: scenario walkthrough, sample agreements, a filled-in ROE, scope and target list, and pre-engagement checklists.
+- [Real World Applied — Frameworks](./resources/frameworks-real-world-applied/) — A practical companion to the [Frameworks](./03-Frameworks/) chapter, applying CREST, PTES, STRIDE, DREAD, OWASP Top 10, MASVS, and MITRE ATT&CK to the same fictional engagement.
 
 ## Ethical Use
 

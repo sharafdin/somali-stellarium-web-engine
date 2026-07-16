@@ -1,0 +1,34 @@
+---
+title: Applying PTES to the Engagement
+description: How the team uses PTES to structure the Hilaac Pay engagement.
+---
+
+Maryooleey uses the **Penetration Testing Execution Standard (PTES)** as the overarching methodology for the Hilaac Pay engagement. This ensures nothing is missed and the client receives a high-quality assessment.
+
+Here is how the seven phases of PTES apply to this specific assessment:
+
+<Steps>
+<Step>
+  **Pre-engagement Interactions** *(already completed)*. The team signed the NDA, MSA, SOW, and Rules of Engagement with Hilaac Pay. Scope was defined to include the web app, mobile app, and API.
+</Step>
+<Step>
+  **Intelligence Gathering**. The testers passively collect information about Hilaac Pay's infrastructure. They find exposed AWS S3 buckets and employee LinkedIn profiles.
+</Step>
+<Step>
+  **Threat Modeling**. The team sits down to identify what assets Hilaac Pay values most (the cardholder data) and models potential attacks using STRIDE and DREAD.
+</Step>
+<Step>
+  **Vulnerability Analysis**. The team runs automated scanners against the web application and performs manual analysis of the mobile app to identify potential flaws like SQL injection or insecure local storage.
+</Step>
+<Step>
+  **Exploitation**. The testers exploit a discovered vulnerability in the API to gain unauthorized access to test data, proving the vulnerability is real.
+</Step>
+<Step>
+  **Post-Exploitation**. After gaining access, the testers attempt to pivot to other systems or escalate privileges to see how much access they can achieve, while strictly adhering to the ROE.
+</Step>
+<Step>
+  **Reporting**. The team compiles an executive summary and a technical report, detailing all findings and mapping them to frameworks like OWASP and MITRE ATT&CK.
+</Step>
+</Steps>
+
+By following PTES, the Maryooleey team ensures a structured and repeatable process.
