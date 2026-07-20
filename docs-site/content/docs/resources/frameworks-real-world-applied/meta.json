@@ -1,0 +1,11 @@
+{
+  "title": "Real World Applied — Frameworks",
+  "pages": [
+    "index",
+    "01-vendor-selection",
+    "02-engagement-methodology",
+    "03-threat-modeling",
+    "04-web-and-mobile-testing",
+    "05-attacker-emulation"
+  ]
+}
